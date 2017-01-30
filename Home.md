@@ -10,6 +10,6 @@ Coincident with the move to the new building in early 2016, unmaintainable legac
 
 ## Overview
 
-The goal of RATT is to create a low-cost access control node that builds on the work that has already been done.  The nodes are a proven and tested platform of hardware and firmware provide enough flexibility to make them adaptable to a variety of applications.  Each tool or piece of equipment has unique needs to make a safe and reliable access control method.  
+The goal of RATT is to create a low-cost access control node that builds on the work that has already been done.  The nodes are a proven and tested platform of hardware and firmware providing enough flexibility to make them adaptable to a variety of applications.  Each tool or piece of equipment has unique needs that demand customization to create a safe and reliable access control method.  
 
 The RATT platform standardizes the elements that do not change across applications (e.g. wifi networking, ACL download via encrypted/authenticated https, user interface elements such as display & buttons).  A corollary output of the RATT project is to analyze various access control scenarios and create an application taxonomy.  The aim is to categorize access control scenarios into a "reasonable" number of standardized models, and build reusable hardware & firmware solutions that can be deployed against these scenarios when additional tools/equipment are brought under access control.
