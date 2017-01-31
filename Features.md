@@ -42,4 +42,7 @@
 
 ## Back Burner
 
-* TBD
+* Consider embedding scripting language for application logic
+  - Base platform firmware in C
+  - Application-specific logic in scripting language, scripts stored on SD card/Flash
+  - May allow for single firmware image for all nodes, with customized script for each tool/equipment
