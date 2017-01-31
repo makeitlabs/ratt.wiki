@@ -4,9 +4,11 @@
 * Robust, reliable hardware & firmware
   - Tolerant of electrically noisy industrial environment - EMI & RFI
   - Robust error handling, timeouts, etc. in firmware
+  - Tolerant to power loss without data corruption (battery backed?)
 * Tolerant to network, server, and other infrastructure outages
-  - Do not depend on live backend connection for authorizations - cache ACL locally and use it
   - Pain-point from legacy system which had a dependency on Internet connectivity to a Google Apps server
+  - Do not depend on live backend connection for authorizations - cache ACL locally and use it
+  - Do not depend on live backend connection for logging - cache locally on NV storage and upload when connection available
 * Fast from cold boot to authorization - 15 seconds or better
   - Not all equipment powered up full-time, e.g. welders
 * Configurable time-out scheme based on tool activity (where applicable)
