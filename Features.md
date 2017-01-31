@@ -47,3 +47,4 @@
   - Application-specific logic in scripting language, scripts stored on SD card/Flash
   - May allow for single firmware image for all nodes, with customized script for each tool/equipment
   - Allows non-embedded programmers to make logic changes or adapt to a tool without compromising stability / integrity of the platform code
+  - See [MicroPython ESP32 Port](https://github.com/micropython/micropython-esp32/tree/esp32/esp32)
