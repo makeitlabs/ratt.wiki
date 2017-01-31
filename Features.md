@@ -17,10 +17,12 @@
 * Informative user experience
   - Whenever possible favor giving user useful information at the access control node
   - e.g. LCD with words "Training Required" better than LED indicating "access denied"
+  - Prominent display of name of who has tool activated
+  - Potential display of last user(s) to have used the tool - shaming concerns?
 
 ## Desired
-* Tool attention required
-  - Simple mechanism for tool users to report issues with the tool back to Resource Manager
+* Tool Needs Attention
+  - Simple mechanism for tool users to report issues back to Resource Manager, right from the access control nodes
   - May be binary, or may allow user to select from configurable canned status messages indicating why tool needs attention (e.g. "damaged," "low on consumables," etc.)
 * Remote lockout feature
   - Combination of backend and access control node features
@@ -29,8 +31,10 @@
 * Tool usage reporting
   - Access control nodes collect and report who has used tools and for how long
   - Backend collects usage data and provide it to Resource Managers via web interface
-* Enhanced user experience via backend
-  - Many potential opportunities
-  - When users denied access to a tool, this is reported to backend and emails/slack messages/etc. could be sent to user informing them of training classes, links to wiki, etc.
+  - Real-time tool status display for members to view via web (idle/active/disabled)
+* More enhanced user experience
+  - When users denied access to a tool, emails/slack messages/etc. could be sent to user informing them of training classes, links to wiki, etc., all via the backend
 
 ## Back Burner
+
+* TBD
