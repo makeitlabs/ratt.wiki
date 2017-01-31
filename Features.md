@@ -46,3 +46,4 @@
   - Base platform firmware in C
   - Application-specific logic in scripting language, scripts stored on SD card/Flash
   - May allow for single firmware image for all nodes, with customized script for each tool/equipment
+  - Allows non-embedded programmers to make logic changes or adapt to a tool without compromising stability / integrity of the platform code
