@@ -20,8 +20,9 @@ While the existing Raspberry Pi platform could be used and built upon for this p
 
 ### General
 * [[Access Control Applications]]
+* [[Features]]
 
 ### RATT Platform Implementation
-* Hardware
-* Firmware
-* User Interface
+* [[Hardware]]
+* [[Firmware]]
+* [[User Interface]]
