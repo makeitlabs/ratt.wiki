@@ -23,6 +23,9 @@
   - Potential display of last user(s) to have used the tool - shaming concerns?
 
 ## Desired
+* OTA Firmware Updates
+  - Must be secure and robust
+  - Must account for customized firmware that will be running on various nodes
 * Tool Needs Attention
   - Simple mechanism for tool users to report issues back to Resource Manager, right from the access control nodes
   - May be binary, or may allow user to select from configurable canned status messages indicating why tool needs attention (e.g. "damaged," "low on consumables," etc.)
