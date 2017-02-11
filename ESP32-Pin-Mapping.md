@@ -3,6 +3,11 @@
 
 | Pin        | Peripheral    | Function                                        |
 | ---------- |---------------| ------------------------------------------------|
+| GPIO4      | RFID Reader   | Serial TXD (ESP32 data out - not used - move!)  |
+| GPIO5      | RFID Reader   | Serial RXD (ESP32 data in from RFID module)     |
+| GPIO18     | RFID Reader   | Serial RTS (not used, need to remove from code) |
+| GPIO19     | RFID Reader   | Serial CTS (not used, need to remove from code) |
+| ---------- |---------------| ------------------------------------------------|
 | GPIO2      | SD Card       | D0 (must be pulled low to go into download mode)|
 | GPIO4      | SD Card       | D1 (not used in 1-line mode)                    |
 | GPIO12/MTDI| SD Card       | D2 (not used in 1-line mode)                    |
