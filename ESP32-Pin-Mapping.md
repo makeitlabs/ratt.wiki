@@ -3,7 +3,7 @@
 
 | Pin        | Peripheral    | Function                                        |
 |------------|---------------| ------------------------------------------------|
-| GPIO4      | RFID Reader   | Serial TXD (ESP32 data out - not used - move!)  |
+| GPIO4      | RFID Reader   | Serial TXD (ESP32 data out - not used - move due to SD card conflict!)  |
 | GPIO5      | RFID Reader   | Serial RXD (ESP32 data in from RFID module)     |
 | GPIO18     | RFID Reader   | Serial RTS (not used, need to remove from code) |
 | GPIO19     | RFID Reader   | Serial CTS (not used, need to remove from code) |
