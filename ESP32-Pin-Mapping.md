@@ -19,9 +19,9 @@
 | GPIO25     | I2S Audio     | Codec WS/LRCLK                                  |
 | GPIO22     | I2S Audio     | Codec DOUT                                      |
 | -          |               |                                                 |
-| GPIO33     | TFT Display   | SPI SCK                                         |
-| GPIO34     | TFT Display   | SPI MOSI                                        |
-| GPIO35     | TFT Display   | SPI MISO                                        |
+| GPIO18     | TFT Display   | SPI SCK                                         |
+| GPIO19     | TFT Display   | SPI MISO                                        |
+| GPIO23     | TFT Display   | SPI MOSI                                        |
 | GPIO36     | TFT Display   | SPI Chip Select                                 |
 | GPIO37     | TFT Display   | Data/Command                                    |
 | GPIO38     | TFT Display   | Backlight                                       |
