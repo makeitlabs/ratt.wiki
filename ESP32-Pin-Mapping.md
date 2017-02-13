@@ -10,10 +10,10 @@
 | GPIO4      | Tch0/HSPI_HD/ADC2_0/GPIO4       | SD Card       | D1 (not used in 1-line mode)                    |
 | GPIO5      | GPIO5/V_SPI_CS0/LED             | TFT Display   | SPI Chip Select                                 |
 | _GPIO6-11_ | _Not present_                   | _N/A_         | _N/A_                                           |
-| GPIO12     | TDI/Tch5/HSPI_Q/ADC2_6/GPIO14   | SD Card       | D2 (not used in 1-line mode)                    |
-| GPIO13     | TCK/Tch4/HSPI_D/ADC2_4/GPIO13   | SD Card       | D3 (not used in 1-line mode)                    |
-| GPIO14     | TMS/Tch6/HSPI_CLK/ADC2_6/GPIO14 | SD Card       | CLK                                             |
-| GPIO15     | TDO/Tch3/HSPI_CS0/ADC2_3/GPIO15 | SD Card       | CMD                                             |
+| GPIO12     | TDI/Tch5/HSPI_Q/ADC2_6/GPIO14   | SD Card       | D2 (not used in 1-line mode) - also JTAG        |
+| GPIO13     | TCK/Tch4/HSPI_D/ADC2_4/GPIO13   | SD Card       | D3 (not used in 1-line mode) - also JTAG        |
+| GPIO14     | TMS/Tch6/HSPI_CLK/ADC2_6/GPIO14 | SD Card       | CLK - also JTAG                                 |
+| GPIO15     | TDO/Tch3/HSPI_CS0/ADC2_3/GPIO15 | SD Card       | CMD - also JTAG                                 |
 | GPIO16     | GPIO16/U2_RXD                   | RFID Reader   | Serial RXD (ESP32 data in from RFID module)     |
 | GPIO17     | GPIO17/U2_TXD                   | RFID Reader   | Serial TXD (ESP32 data out - not used, remove)  |
 | GPIO18     | SCK/GPIO18/V_SPI_CLK            | TFT Display   | SPI SCK                                         |
