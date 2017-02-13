@@ -37,5 +37,8 @@
 | GPIO39     | ADC1_3/GPIO39/SenseVN           |               | GPIO input only/no internal pullup              |
 
 
-See also:
+ESP32-Thing:
 ![](https://cdn.sparkfun.com/assets/learn_tutorials/5/0/7/esp32-thing-graphical-datasheet-v02.png)
+
+ESP32-WROOM module:
+![](https://cdn.sparkfun.com/assets/home_page_posts/2/0/1/7/esp32-wroom-03-2.png)
