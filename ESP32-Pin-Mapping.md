@@ -36,3 +36,6 @@
 | GPIO38     | ADC1_2/GPIO38/CapVN             |               | GPIO input only/no internal pullup              |
 | GPIO39     | ADC1_3/GPIO39/SenseVN           |               | GPIO input only/no internal pullup              |
 
+
+See also:
+![](https://cdn.sparkfun.com/assets/learn_tutorials/5/0/7/esp32-thing-graphical-datasheet-v02.png)
