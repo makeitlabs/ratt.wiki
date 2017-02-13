@@ -9,7 +9,7 @@
 | GPIO3      | CLK2/GPIO3/U0_RXD               | USB-Serial    | UART0 RXD from FTDI USB Serial                  |
 | GPIO4      | Tch0/HSPI_HD/ADC2_0/GPIO4       | SD Card       | D1 (not used in 1-line mode)                    |
 | GPIO5      | GPIO5/V_SPI_CS0/LED             | TFT Display   | SPI Chip Select                                 |
-| _GPIO6-11_ | _Not present_                   |               |                                                 |
+| _GPIO6-11_ | _Not present_                   | _N/A_         | _N/A_                                           |
 | GPIO12     | TDI/Tch5/HSPI_Q/ADC2_6/GPIO14   | SD Card       | D2 (not used in 1-line mode)                    |
 | GPIO13     | TCK/Tch4/HSPI_D/ADC2_4/GPIO13   | SD Card       | D3 (not used in 1-line mode)                    |
 | GPIO14     | TMS/Tch6/HSPI_CLK/ADC2_6/GPIO14 | SD Card       | CLK                                             |
@@ -18,15 +18,15 @@
 | GPIO17     | GPIO17/U2_TXD                   | RFID Reader   | Serial TXD (ESP32 data out - not used, remove)  |
 | GPIO18     | SCK/GPIO18/V_SPI_CLK            | TFT Display   | SPI SCK                                         |
 | GPIO19     | MISO/GPIO19/V_SPI_Q/U0_RTS      | TFT Display   | SPI MISO                                        |
-| _GPIO20_   | _Not present_                   |               |                                                 |
+| _GPIO20_   | _Not present_                   | _N/A_         | _N/A_                                           |
 | GPIO21     | SDA/GPIO21/V_SPI_HD             |               |                                                 |
 | GPIO22     | SCL/GPIO22/V_SPI_WP/U0_RTS      | I2S Audio     | Codec DOUT                                      |
 | GPIO23     | MOSI/GPIO23/V_SPI_D             | TFT Display   | SPI MOSI                                        |
-| _GPIO24_   | _Not present_                   |               |                                                 |
+| _GPIO24_   | _Not present_                   | _N/A_         | _N/A_                                           |
 | GPIO25     | DAC1/ADC2_8/GPIO25              | I2S Audio     | Codec WS/LRCLK                                  |
 | GPIO26     | DAC2/ADC2_9/GPIO26              | I2S Audio     | Codec BCK                                       |
 | GPIO27     | Tch7/ADC2_7/GPIO27              | TFT Display   | Data/Command                                    |
-| _GPIO28-31_| _Not present_                   |               |                                                 |
+| _GPIO28-31_| _Not present_                   | _N/A_         | _N/A_                                           |
 | GPIO32     | Tch9/ADC1_4/GPIO32/XTAL32       | TFT Display   | Controller Reset                                |
 | GPIO33     | Tch8/ADC1_5/GPIO33/XTAL32       | TFT Display   | Backlight                                       |
 | GPIO34     | VDET1/ADC1_6/GPIO34             |               | GPIO input only/no internal pullup              |
