@@ -3,7 +3,7 @@
 
 | Pin        | ESP32 Functions                 | RATT Usage    | Function                                        |
 |------------|---------------------------------| --------------|-------------------------------------------------|
-| GPIO0      | BUTTON/Tch1/ADC2_1/GPIO0/CLK1   |               | Bootloader mode                               |
+| GPIO0      | BUTTON/Tch1/ADC2_1/GPIO0/CLK1   | Bootloader    | FTDI USB Serial to enable bootloader on reboot  |
 | GPIO1      | CLK3/GPIO1/U0_TXD               | USB-Serial    | UART0 TXD to FTDI USB Serial                    |
 | GPIO2      | Tch2/HSPI_WP/ADC2_2/GPIO21/CS   | SD Card       | D0 (must be pulled low to go into download mode)|
 | GPIO3      | CLK2/GPIO3/U0_RXD               | USB-Serial    | UART0 RXD from FTDI USB Serial                  |
