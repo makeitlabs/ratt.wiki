@@ -15,12 +15,12 @@
 | GPIO14     | TMS/Tch6/HSPI_CLK/ADC2_6/GPIO14 | SD Card       | CLK - also JTAG                                 |
 | GPIO15     | TDO/Tch3/HSPI_CS0/ADC2_3/GPIO15 | SD Card       | CMD - also JTAG                                 |
 | GPIO16     | GPIO16/U2_RXD                   | RFID Reader   | Serial RXD (ESP32 data in from RFID module)     |
-| GPIO17     | GPIO17/U2_TXD                   | RFID Reader   | Serial TXD (ESP32 data out - not used, remove)  |
+| GPIO17     | GPIO17/U2_TXD                   | I2S Audio     | Codec DOUT                                      |
 | GPIO18     | SCK/GPIO18/V_SPI_CLK            | TFT Display   | SPI SCK                                         |
 | GPIO19     | MISO/GPIO19/V_SPI_Q/U0_RTS      | TFT Display   | SPI MISO                                        |
 | _GPIO20_   | _Not present_                   | _N/A_         | _N/A_                                           |
-| GPIO21     | SDA/GPIO21/V_SPI_HD             |               |                                                 |
-| GPIO22     | SCL/GPIO22/V_SPI_WP/U0_RTS      | I2S Audio     | Codec DOUT                                      |
+| GPIO21     | SDA/GPIO21/V_SPI_HD             | I2C Bus       | I2C SDA                                         |
+| GPIO22     | SCL/GPIO22/V_SPI_WP/U0_RTS      | I2C Bus       | I2C SCL                                         |
 | GPIO23     | MOSI/GPIO23/V_SPI_D             | TFT Display   | SPI MOSI                                        |
 | _GPIO24_   | _Not present_                   | _N/A_         | _N/A_                                           |
 | GPIO25     | DAC1/ADC2_8/GPIO25              | I2S Audio     | Codec WS/LRCLK                                  |
