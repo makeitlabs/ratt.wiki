@@ -31,10 +31,10 @@
 | GPIO33     | Tch8/ADC1_5/GPIO33/XTAL32       | TFT Display   | Backlight                                       |
 | GPIO34     | VDET1/ADC1_6/GPIO34             |               | GPIO input only/no internal pullup              |
 | GPIO35     | VDET2/ADC1_7/GPIO35             |               | GPIO input only/no internal pullup              |
-| GPIO36     | ADC1_0/GPIO36/SenseVP           |               | GPIO input only/no internal pullup              |
-| GPIO37     | ADC1_1/GPIO37/CapVP             |               | GPIO input only/no internal pullup              |
-| GPIO38     | ADC1_2/GPIO38/CapVN             |               | GPIO input only/no internal pullup              |
-| GPIO39     | ADC1_3/GPIO39/SenseVN           |               | GPIO input only/no internal pullup              |
+| GPIO36     | ADC1_0/GPIO36/SenseVP           | Button 1      | GPIO input only/no internal pullup              |
+| GPIO37     | ADC1_1/GPIO37/CapVP             | Button 2      | GPIO input only/no internal pullup              |
+| GPIO38     | ADC1_2/GPIO38/CapVN             | Button 3      | GPIO input only/no internal pullup              |
+| GPIO39     | ADC1_3/GPIO39/SenseVN           | Button 4      | GPIO input only/no internal pullup              |
 
 
 ESP32-Thing:
