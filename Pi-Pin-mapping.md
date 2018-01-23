@@ -28,14 +28,14 @@
 | 23         | GPIO11/SPI_SCLK                 | LCD_SCLK      | SPI Clock for LCD                               |
 | 24         | GPIO8/SPI_CS0                   | LCD_CS        | Chip select for LCD                             |
 | 25         | GND                             | POWER         |                                                 |
-| 26         | GPIO7/SPI_CS1                   |               |                                                 |
+| 26         | GPIO7/SPI_CS1                   | /BUTTON1      | Active low button input (function TBD)          |
 | 27         | GPIO0/ID_SD                     | NC            | Reserved by Pi for HAT EEPROM                   |
 | 28         | GPIO1/ID_SC                     | NC            | Reserved by Pi for HAT EEPROM                   |
-| 29         | GPIO5/GPCLK1                    |               |                                                 |
+| 29         | GPIO5/GPCLK1                    | /LED0         | General purpose LED indicator                   |
 | 30         | GND                             | POWER         |                                                 |
-| 31         | GPIO6/GPCLK2                    |               |                                                 |
-| 32         | GPIO12                          |               |                                                 |
-| 33         | GPIO13/PWM1                     |               |                                                 |
+| 31         | GPIO6/GPCLK2                    | /BUTTON0      | Active low button input (function TBD)          |
+| 32         | GPIO12                          | /BUTTON2      | Active low button input (function TBD)          |
+| 33         | GPIO13/PWM1                     | /BUTTON3      | Active low button input (function TBD)          |
 | 34         | GND                             | POWER         |                                                 |
 | 35         | GPIO19/PWM1/SPI1_MISO/I2S_LRCLK | I2S LRCLK     | LR Clock for I2S audio DAC                      |
 | 36         | GPIO16/SPI1_CS2                 |               |                                                 |
