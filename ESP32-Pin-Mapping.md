@@ -1,5 +1,6 @@
 # RATT ESP32 Pin Mapping
 
+(Note this is for the early hand-wired prototype only - As of Jan 2018 platform has moved to RPi Zero W)
 
 | Pin        | ESP32 Functions                 | RATT Usage    | Function                                        |
 |------------|---------------------------------| --------------|-------------------------------------------------|
