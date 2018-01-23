@@ -3,10 +3,10 @@
 
 | Pin        | Raspberry Pi Functions          | RATT Usage    | Function                                        |
 |------------|---------------------------------| --------------|-------------------------------------------------|
-| 1          | +3V3 OUT                        | POWER         |                                                 |
-| 2          | +5V                             | POWER         |                                                 |
+| 1          | +3V3 OUT                        | POWER         | Output only                                     |
+| 2          | +5V                             | POWER         | 5V input up to 10W recommended, NO protection   |
 | 3          | GPIO2/I2C1_SDA                  | I2C SDA       | I2C bus for I/O expander and other peripherals  |
-| 4          | +5V                             | POWER         |                                                 |
+| 4          | +5V                             | POWER         | 5V input up to 10W recommended, NO protection   |
 | 5          | GPIO3/I2C1_SCL                  | I2C SCL       | I2C bus for I/O expander and other peripherals  |
 | 6          | GND                             | POWER         |                                                 |
 | 7          | GPIO4/GPCLK0                    | I/O exp IRQ   | Active low interrupt from I/O expander          |
@@ -15,11 +15,11 @@
 | 10         | GPIO15/UART0_RX                 | RFID RX       | Received data from RFID module                  |
 | 11         | GPIO17                          |               |                                                 |
 | 12         | GPIO18/PWM0/SPI1_CS0/I2S_CLK    | I2S CLK       | Clock for I2S audio DAC                         |
-| 13         | GPIO27/ARM_TMS                  | PWR_SHUTDOWN  | Self-shutdown signal when on battery (TBD)      |
+| 13         | GPIO27/ARM_TMS                  | PWR_SHUTDOWN  | Self-shutdown signal for battery (details TBD)  |
 | 14         | GND                             | POWER         |                                                 |
 | 15         | GPIO22                          |               |                                                 |
 | 16         | GPIO23                          | LCD BACKLIGHT | On/Off/PWM control of LED backlight in LCD      |
-| 17         | +3V3 OUT                        | POWER         |                                                 |
+| 17         | +3V3 OUT                        | POWER         | Output only                                     |
 | 18         | GPIO24                          | LCD D/C       | Data/Command control for LCD                    |
 | 19         | GPIO10/SPI_MOSI                 | LCD_MOSI      | Master Out Slave In (data to LCD)               |
 | 20         | GND                             | POWER         |                                                 |
@@ -39,7 +39,7 @@
 | 34         | GND                             | POWER         |                                                 |
 | 35         | GPIO19/PWM1/SPI1_MISO/I2S_LRCLK | I2S LRCLK     | LR Clock for I2S audio DAC                      |
 | 36         | GPIO16/SPI1_CS2                 |               |                                                 |
-| 37         | GPIO26                          | PWR_LOSS      | Power loss signal (TBD)                         |
+| 37         | GPIO26                          | PWR_LOSS      | Power loss signal / running on battery (TBD)    |
 | 38         | GPIO20/SPI1_MOSI/I2S_DIN        |               | (Reserved for I2S)                              |
 | 39         | GND                             | POWER         |                                                 |
 | 40         | GPIO21/SPI1_SCLK/I2S_DOUT       | I2S DOUT      | Data for I2S audio DAC                          |
