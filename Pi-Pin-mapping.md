@@ -32,14 +32,14 @@
 | 27         | GPIO0/ID_SD                     | NC            | Reserved by Pi for HAT EEPROM                   |
 | 28         | GPIO1/ID_SC                     | NC            | Reserved by Pi for HAT EEPROM                   |
 | 29         | GPIO5/GPCLK1                    |               |                                                 |
-| 30         | GND                             |               |                                                 |
+| 30         | GND                             | POWER         |                                                 |
 | 31         | GPIO6/GPCLK2                    |               |                                                 |
 | 32         | GPIO12                          |               |                                                 |
 | 33         | GPIO13/PWM1                     |               |                                                 |
-| 34         | GND                             |               |                                                 |
+| 34         | GND                             | POWER         |                                                 |
 | 35         | GPIO19/PWM1/SPI1_MISO/I2S_LRCLK | I2S LRCLK     | LR Clock for I2S audio DAC                      |
 | 36         | GPIO16/SPI1_CS2                 |               |                                                 |
 | 37         | GPIO26                          | PWR_LOSS      | Power loss signal (TBD)                         |
 | 38         | GPIO20/SPI1_MOSI/I2S_DIN        |               | (Reserved for I2S)                              |
-| 39         | GND                             |               |                                                 |
+| 39         | GND                             | POWER         |                                                 |
 | 40         | GPIO21/SPI1_SCLK/I2S_DOUT       | I2S DOUT      | Data for I2S audio DAC                          |
