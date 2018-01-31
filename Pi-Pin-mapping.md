@@ -17,7 +17,7 @@
 | 12         | GPIO18/PWM0/SPI1_CS0/I2S_CLK    | I2S CLK       | Clock for I2S audio DAC                         |
 | 13         | GPIO27/ARM_TMS                  | PWR_SHUTDOWN  | Self-shutdown signal for battery (details TBD)  |
 | 14         | GND                             | POWER         |                                                 |
-| 15         | GPIO22                          |               |                                                 |
+| 15         | GPIO22                          |               | (Temporarily used to redirect SPI_CS1)          |
 | 16         | GPIO23                          | LCD BACKLIGHT | On/Off/PWM control of LED backlight in LCD      |
 | 17         | +3V3 OUT                        | POWER         | Output only                                     |
 | 18         | GPIO24                          | LCD D/C       | Data/Command control for LCD                    |
@@ -28,14 +28,14 @@
 | 23         | GPIO11/SPI_SCLK                 | LCD_SCLK      | SPI Clock for LCD                               |
 | 24         | GPIO8/SPI_CS0                   | LCD_CS        | Chip select for LCD                             |
 | 25         | GND                             | POWER         |                                                 |
-| 26         | GPIO7/SPI_CS1                   | /BUTTON1      | Active low button input (function TBD)          |
+| 26         | GPIO7/SPI_CS1                   | /BUTTON1      | Active low button input (DOWN, 2nd from left)   |
 | 27         | GPIO0/ID_SD                     | NC            | Reserved by Pi for HAT EEPROM                   |
 | 28         | GPIO1/ID_SC                     | NC            | Reserved by Pi for HAT EEPROM                   |
 | 29         | GPIO5/GPCLK1                    | /LED0         | General purpose LED indicator                   |
 | 30         | GND                             | POWER         |                                                 |
-| 31         | GPIO6/GPCLK2                    | /BUTTON0      | Active low button input (function TBD)          |
-| 32         | GPIO12                          | /BUTTON2      | Active low button input (function TBD)          |
-| 33         | GPIO13/PWM1                     | /BUTTON3      | Active low button input (function TBD)          |
+| 31         | GPIO6/GPCLK2                    | /BUTTON0      | Active low button input (ESC/BACK, leftmost)    |
+| 32         | GPIO12                          | /BUTTON2      | Active low button input (UP, 3rd from left)     |
+| 33         | GPIO13/PWM1                     | /BUTTON3      | Active low button input (ENTER, rightmost)      |
 | 34         | GND                             | POWER         |                                                 |
 | 35         | GPIO19/PWM1/SPI1_MISO/I2S_LRCLK | I2S LRCLK     | LR Clock for I2S audio DAC                      |
 | 36         | GPIO16/SPI1_CS2                 |               |                                                 |
