@@ -13,7 +13,7 @@
 | 8          | GPIO14/UART0_TX                 | RFID TX       | Optional TX to RFID module (or other device)    |
 | 9          | GND                             | POWER         |                                                 |
 | 10         | GPIO15/UART0_RX                 | RFID RX       | Received data from RFID module                  |
-| 11         | GPIO17                          |               |                                                 |
+| 11         | GPIO17                          | I2C exp reset | I2C I/O expander /RESET                         |
 | 12         | GPIO18/PWM0/SPI1_CS0/I2S_CLK    | I2S CLK       | Clock for I2S audio DAC                         |
 | 13         | GPIO27/ARM_TMS                  | PWR_SHUTDOWN  | Self-shutdown signal for battery (details TBD)  |
 | 14         | GND                             | POWER         |                                                 |
