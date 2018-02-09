@@ -30,7 +30,7 @@ Raspberry Pi (Zero W)
 | 23         | GPIO11/SPI_SCLK                 | LCD_SCLK      | SPI Clock for LCD                               |
 | 24         | GPIO8/SPI_CS0                   | LCD_CS        | Chip select for LCD                             |
 | 25         | GND                             | POWER         |                                                 |
-| 26         | GPIO7/SPI_CS1                   |               |                                                 |
+| 26         | GPIO7/SPI_CS1                   | RESERVED      | SPI_CS1                                         |
 | 27         | GPIO0/ID_SD                     | NC            | Reserved by Pi for HAT EEPROM                   |
 | 28         | GPIO1/ID_SC                     | NC            | Reserved by Pi for HAT EEPROM                   |
 | 29         | GPIO5/GPCLK1                    | /LED0         | General purpose LED indicator                   |
@@ -60,9 +60,9 @@ I/O Expander PCA9539
 | P06 (10)   |  Application IO6                                 |
 | P07 (11)   |  Application IO7                                 |
 | P10 (13)   |  /BUTTON0 - Leftmost key (KEY_ESC)               |
-| P11 (14)   |  /BUTTON1 - Leftmost key (KEY_DOWN)              |
-| P12 (15)   |  /BUTTON2 - Leftmost key (KEY_UP)                |
-| P13 (16)   |  /BUTTON3 - Leftmost key (KEY_ENTER)             |
+| P11 (14)   |  /BUTTON1 -              (KEY_DOWN)              |
+| P12 (15)   |  /BUTTON2 -              (KEY_UP)                |
+| P13 (16)   |  /BUTTON3 - Rightmost key (KEY_ENTER)            |
 | P14 (17)   |                                                  |
 | P15 (18)   |                                                  |
 | P16 (19)   |                                                  |
