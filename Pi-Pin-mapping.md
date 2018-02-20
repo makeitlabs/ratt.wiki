@@ -20,20 +20,20 @@ Raspberry Pi (Zero W)
 | 13         | GPIO27/ARM_TMS                  | PWR_SHUTDOWN  | Self-shutdown signal for battery (details TBD)  |
 | 14         | GND                             | POWER         |                                                 |
 | 15         | GPIO22                          |               |                                                 |
-| 16         | GPIO23                          | LCD BACKLIGHT | On/Off/PWM control of LED backlight in LCD      |
+| 16         | GPIO23                          | LCD_RESET     | Reset control for LCD                           |
 | 17         | +3V3 OUT                        | POWER         | Output only                                     |
 | 18         | GPIO24                          | LCD D/C       | Data/Command control for LCD                    |
 | 19         | GPIO10/SPI_MOSI                 | LCD_MOSI      | Master Out Slave In (data to LCD)               |
 | 20         | GND                             | POWER         |                                                 |
 | 21         | GPIO9/SPI_MISO                  | LCD_MISO      | Master In Slave Out (data from LCD)             |
-| 22         | GPIO25                          | LCD_RESET     | Reset control for LCD                           |
+| 22         | GPIO25                          |               |                                                 |
 | 23         | GPIO11/SPI_SCLK                 | LCD_SCLK      | SPI Clock for LCD                               |
 | 24         | GPIO8/SPI_CS0                   | LCD_CS        | Chip select for LCD                             |
 | 25         | GND                             | POWER         |                                                 |
 | 26         | GPIO7/SPI_CS1                   | RESERVED      | SPI_CS1                                         |
 | 27         | GPIO0/ID_SD                     | NC            | Reserved by Pi for HAT EEPROM                   |
 | 28         | GPIO1/ID_SC                     | NC            | Reserved by Pi for HAT EEPROM                   |
-| 29         | GPIO5/GPCLK1                    | /LED0         | General purpose LED indicator                   |
+| 29         | GPIO5/GPCLK1                    | LCD_BL        | On/Off/PWM control of LED backlight in LCD      |
 | 30         | GND                             | POWER         |                                                 |
 | 31         | GPIO6/GPCLK2                    |               |                                                 |
 | 32         | GPIO12                          |               |                                                 |
@@ -63,7 +63,7 @@ I/O Expander PCA9539
 | P11 (14)   |  /BUTTON1 -              (KEY_DOWN)              |
 | P12 (15)   |  /BUTTON2 -              (KEY_UP)                |
 | P13 (16)   |  /BUTTON3 - Rightmost key (KEY_ENTER)            |
-| P14 (17)   |                                                  |
-| P15 (18)   |                                                  |
+| P14 (17)   |  /LED0                                           |
+| P15 (18)   |  /LED1                                           |
 | P16 (19)   |                                                  |
 | P17 (20)   |                                                  |
