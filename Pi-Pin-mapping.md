@@ -11,11 +11,11 @@ Raspberry Pi (Zero W)
 | 4          | +5V                             | POWER         | 5V input up to 10W recommended, NO protection   |
 | 5          | GPIO3/I2C1_SCL                  | I2C SCL       | I2C bus for I/O expander and other peripherals  |
 | 6          | GND                             | POWER         |                                                 |
-| 7          | GPIO4/GPCLK0                    | I/O exp IRQ   | Active low interrupt from I/O expander          |
+| 7          | GPIO4/GPCLK0                    | I/O exp /RST  | Active low reset line for I/O expander          |
 | 8          | GPIO14/UART0_TX                 | RFID TX       | Optional TX to RFID module (or other device)    |
 | 9          | GND                             | POWER         |                                                 |
 | 10         | GPIO15/UART0_RX                 | RFID RX       | Received data from RFID module                  |
-| 11         | GPIO17                          | I2C exp reset | I2C I/O expander /RESET                         |
+| 11         | GPIO17                          | I2C exp /INT  | Active low interrupt line for I/O expander      |
 | 12         | GPIO18/PWM0/SPI1_CS0/I2S_CLK    | I2S CLK       | Clock for I2S audio DAC                         |
 | 13         | GPIO27/ARM_TMS                  | PWR_SHUTDOWN  | Self-shutdown signal for battery (details TBD)  |
 | 14         | GND                             | POWER         |                                                 |
@@ -36,7 +36,7 @@ Raspberry Pi (Zero W)
 | 29         | GPIO5/GPCLK1                    | LCD_BL        | On/Off/PWM control of LED backlight in LCD      |
 | 30         | GND                             | POWER         |                                                 |
 | 31         | GPIO6/GPCLK2                    |               |                                                 |
-| 32         | GPIO12                          |               |                                                 |
+| 32         | GPIO12                          | CHARGE_STATUS | LiPo charger status                             |
 | 33         | GPIO13/PWM1                     |               |                                                 |
 | 34         | GND                             | POWER         |                                                 |
 | 35         | GPIO19/PWM1/SPI1_MISO/I2S_LRCLK | I2S LRCLK     | LR Clock for I2S audio DAC                      |
