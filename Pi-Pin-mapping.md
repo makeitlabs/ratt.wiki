@@ -3,6 +3,8 @@
 Raspberry Pi (Zero W)
 ---------------------
 
+![](http://www.raspberry-projects.com/pi/wp-content/uploads/2016/05/rpi_zero_io_pinouts.jpg)
+
 | Pin        | Raspberry Pi Functions          | RATT Usage    | Function                                        |
 |------------|---------------------------------| --------------|-------------------------------------------------|
 | 1          | +3V3 OUT                        | POWER         | Output only                                     |
