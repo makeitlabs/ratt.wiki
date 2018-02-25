@@ -53,19 +53,19 @@ I/O Expander PCA9539
 
 | Pin        |  Function                                        |
 |------------|--------------------------------------------------|
-| P00 (4)    |  Application IO0                                 |
-| P01 (5)    |  Application IO1                                 |
-| P02 (6)    |  Application IO2                                 |
-| P03 (7)    |  Application IO3                                 |
-| P04 (8)    |  Application IO4                                 |
-| P05 (9)    |  Application IO5                                 |
-| P06 (10)   |  Application IO6                                 |
-| P07 (11)   |  Application IO7                                 |
+| P00 (4)    |  Application IN0 (Grove 1 Pin 1)                 |
+| P01 (5)    |  Application IN1 (Grove 1 Pin 2)                 |
+| P02 (6)    |  Application IN2 (Grove 2 Pin 1)                 |
+| P03 (7)    |  Application IN3 (Grove 2 Pin 2)                 |
+| P04 (8)    |  Application OUT0 (Grove 3 Pin 1)                |
+| P05 (9)    |  Application OUT1 (Grove 3 Pin 2)                |
+| P06 (10)   |  Application OUT2 (Grove 4 Pin 1)                |
+| P07 (11)   |  Application OUT3 (Grove 4 Pin 2)                |
 | P10 (13)   |  /BUTTON0 - Leftmost key (KEY_ESC)               |
 | P11 (14)   |  /BUTTON1 -              (KEY_DOWN)              |
 | P12 (15)   |  /BUTTON2 -              (KEY_UP)                |
 | P13 (16)   |  /BUTTON3 - Rightmost key (KEY_ENTER)            |
 | P14 (17)   |  /LED0                                           |
 | P15 (18)   |  /LED1                                           |
-| P16 (19)   |                                                  |
-| P17 (20)   |                                                  |
+| P16 (19)   |  Unused, pulled up                               |
+| P17 (20)   |  Unused, pulled up                               |
